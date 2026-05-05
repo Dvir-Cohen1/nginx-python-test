@@ -7,5 +7,5 @@ def home():
     return "Hello from Flask 🚀"
 
 @app.route("/route")
-def home():
+def route():
     return "this is another route"
