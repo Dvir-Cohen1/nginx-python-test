@@ -11,5 +11,5 @@ def route():
     return "this is another route"
 
 @app.route("/routeTwo")
-def route():
+def routeTwo():
     return "this is another routeTwo"
