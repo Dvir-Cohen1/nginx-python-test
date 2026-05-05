@@ -9,3 +9,7 @@ def home():
 @app.route("/route")
 def route():
     return "this is another route"
+
+@app.route("/routeTwo")
+def route():
+    return "this is another routeTwo"
